@@ -1,0 +1,2 @@
+run_timestamp,source_file,agent_id,packages_delivered,total_distance,efficiency,rank
+2026-06-04 12:58:36,base_case.json,A3,1,14.14,14.14,1
